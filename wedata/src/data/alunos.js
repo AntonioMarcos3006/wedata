@@ -13,9 +13,9 @@ export const meuPerfil = {
 export const alunos = [
   {
     id: 1,
-    nome: "Miguel Soares de Sá Prudêncio",
+    nome: "Miguel Soares de Sá Prudêncio Sucupira",
     profissao: "Desenvolvedor Front-End",
-    idade: 19,
+    idade: 16,
     descricao:
       "Apaixonado por design systems e acessibilidade. Gosta de transformar protótipos do Figma em interfaces bem acabadas.",
     curtidas: 52,
@@ -25,17 +25,17 @@ export const alunos = [
     id: 2,
     nome: "Lorenzo Guedes Marca",
     profissao: "Desenvolvedor Front-End",
-    idade: 21,
+    idade: 16,
     descricao:
       "Foca em componentes reutilizáveis e código organizado. Estudando React e boas práticas de CSS.",
-    curtidas: 28,
+    curtidas: 16,
     foto: null,
   },
   {
     id: 3,
     nome: "Felipe do Prado",
     profissao: "Desenvolvedor Front-End",
-    idade: 20,
+    idade: 17,
     descricao:
       "Curte criar páginas responsivas que funcionam bem em qualquer tela. Sempre testando no celular antes de entregar.",
     curtidas: 41,
@@ -45,7 +45,7 @@ export const alunos = [
     id: 4,
     nome: "Marina Navas",
     profissao: "Desenvolvedor Front-End",
-    idade: 18,
+    idade: 15,
     descricao:
       "Apaixonada por detalhes visuais e animações sutis. Construindo seus primeiros projetos com React e JavaScript.",
     curtidas: 19,
@@ -55,7 +55,7 @@ export const alunos = [
     id: 5,
     nome: "Gustavo Constantino",
     profissao: "Desenvolvedor Front-End",
-    idade: 22,
+    idade: 18,
     descricao:
       "Gosta de consumir APIs e transformar dados em telas claras. Atualmente aprofundando seus estudos em React Router e hooks.",
     curtidas: 33,
